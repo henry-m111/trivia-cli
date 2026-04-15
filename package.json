@@ -1,0 +1,11 @@
+{
+  "name": "trivia-cli",
+  "version": "1.0.0",
+  "description": "A CLI trivia game built with JavaScript — Summative Lab",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Henry Muchiri",
+  "license": "MIT"
+}
